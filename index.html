@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main>
+    <div class="card">
+      <div class="card-title">
+        <h1>Password Generator</h1>
+        <p>Create a secure and strong password</p>
+      </div>
+
+      <div class="generated-password-container">
+        <p class="password-placeholder" id="password-placeholder">P@sSw0rd!</p>
+        <p class="password" id="password"></p>
+        <button id="copy-button"><i class="fa-solid fa-copy"></i></button>
+        <div class="hidden copied" id="copied">Copied!</div>
+      </div>
+
+      <form id="generate-password-form">
+        <div class="password-length-container">
+          <div class="password-length-display">
+            <label for="length">Password Length</label>
+            <p id="p-length">12</p>
+          </div>
+
+          <input type="range" min="8" max="30" name="length" id="length" value="12"
+            style="background: linear-gradient(to right, rgb(19, 127, 236) 0%, rgb(19, 127, 236) 18.1818%, rgb(74, 85, 104) 18.1818%, rgb(74, 85, 104) 100%);">
+        </div>
+
+        <div class="options-container">
+          <p class="options-title">Options</p>
+          <div class="option">
+            <input type="checkbox" name="upper" id="upper">
+            <label for="upper">Include Uppercase</label>
+          </div>
+
+          <div class="option">
+            <input type="checkbox" name="numbers" id="numbers">
+            <label for="numbers">Include Numbers</label>
+          </div>
+
+          <div class="option">
+            <input type="checkbox" name="symbols" id="symbols">
+            <label for="symbols">Include Symbols</label>
+          </div>
+        </div>
+
+        <button type="submit"><i class="fa-solid fa-rotate-right"></i> Generate Password</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+    integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>
